@@ -1,0 +1,20 @@
+[project]
+name="build123d-test"
+version="0.1"
+requires-python=">= 3.14"
+
+dependencies = [
+	"build123d",
+	"ocp_viewer"
+]
+
+[tool.pyrefly]
+preset = "all"
+[tool.pyrefly.errors]
+explicit-any = false
+unknown-argument-type = false
+implicit-bool = false
+
+[tool.ruff]
+lint.ignore = ["B008", "B006", "BLE001", "TRY002"]
+exclude=["build/"]
