@@ -14,6 +14,7 @@ preset = "all"
 explicit-any = false
 unknown-argument-type = false
 implicit-bool = false
+unused-call-result = false
 
 [tool.ruff]
 lint.ignore = ["B008", "B006", "BLE001", "TRY002"]
